@@ -1,0 +1,5 @@
+Licensing scope
+
+Upstream-derived RVSWD transport and conservatively designated debug/memory/Flash helpers remain MIT (LICENSES/MIT-Nicolai-Electronics.txt). Independently owned, copyrightable project diagnostic and UI additions identified in the firmware are offered under LICENSES/PolyForm-Noncommercial-1.0.0.txt or separate commercial agreement. Required Notice: Copyright (c) 2026 Piraniya24 (eligible project-owned additions).
+
+Nothing restricts existing MIT rights or independent implementations. No claim is made to rights not held by the project owner.
