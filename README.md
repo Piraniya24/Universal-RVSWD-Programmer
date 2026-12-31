@@ -1,6 +1,6 @@
 # Universal RVSWD Programmer
 
-**v1.10.1 — source-only release candidate**
+**v1.10.1 — source-only release**
 
 Maximum functionality. Minimum hardware.
 Free for makers. Fair for creators.
@@ -9,7 +9,7 @@ Experimental programmer for WCH RISC-V targets. [Русский](README_RU.md)
 
 | Host | Status |
 |---|---|
-| ESP32-C3 | Hardware-tested predecessor |
+| ESP32-C3 | Hardware tested (Flash read) |
 | RP2040 | Next |
 | ESP32-S3 | Planned |
 | Other ESP32 | Planned |
@@ -17,7 +17,7 @@ Experimental programmer for WCH RISC-V targets. [Русский](README_RU.md)
 | AVR / ATtiny | Research |
 | CH32 | Research |
 
-Only CH32V203F8P6 has been tested as a target. Earlier hardware test programmed and verified 84 bytes and confirmed PA0 Blink after power cycle. This release changes labels and licensing comments; not separately compiled or hardware-tested.
+Only CH32V203F8P6 has been tested as a target. Earlier hardware test programmed and verified 84 bytes and confirmed PA0 Blink after power cycle. This release changes labels and licensing comments; compiled, uploaded and Flash-read tested by the owner from this repository. Flash programming and cold boot were verified on the predecessor.
 
 ## Quick start
 Open `firmware/esp32-c3/Universal_RVSWD_Programmer/Universal_RVSWD_Programmer.ino` in Arduino IDE. ESP32C3 Dev Module, USB CDC On Boot enabled, Serial 115200. Exact tested board package version unknown. See [wiring](hardware/ESP32-C3-CH32V203.md).
