@@ -1,12 +1,18 @@
 # Roadmap / План развития
 
-- [x] ESP32-C3 -> CH32V203F8P6 predecessor: debug, RAM, Flash Blink, cold boot verified.
-- [x] Compile, upload and Flash-read smoke-test v1.10.1.
-- [ ] Portable RVSWD core.
-- [ ] RP2040 host (first port).
-- [ ] ESP32-S3 and other ESP32 hosts.
-- [ ] STM32 host.
-- [ ] Investigate AVR/ATtiny and CH32 hosts.
-- [ ] Safe erase, arbitrary BIN/HEX upload, target detection and additional targets.
-
-Mark Hardware Tested only after physical confirmation.
+- [x] ESP32-C3 debug, RAM, Flash Blink, cold boot.
+- [x] v1.10.1 initial source publication.
+- [x] Selective erase and adjacent-block preservation on ESP32-C3.
+- [x] Mass erase 64 KiB.
+- [x] Portable HAL, RVSWD core and CH32V203 Flash driver.
+- [x] RP2040 hardware port.
+- [x] STM32F103 hardware port.
+- [x] ESP32-S3 hardware port.
+- [ ] Commit exact tested multi-platform source snapshots.
+- [ ] Regression test v1.20 on ESP32-C3.
+- [ ] Selective erase and adjacent-block preservation on RP2040, STM32 and ESP32-S3.
+- [ ] Stable v1.20.0 tag/release after validation.
+- [ ] CH32V003 host feasibility.
+- [ ] AVR/ATtiny lightweight host feasibility.
+- [ ] RP2350 host after hardware arrives.
+- [ ] Arbitrary BIN/HEX upload, target detection, additional targets and safety checks.
