@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.20-dev — 2027-01-01
+- STM32 HAL and ESP32-S3 selection, portable Serial formatting.
+- STM32 and S3 hardware validated through cold boot.
+- Stable release pending regression and selective erase tests.
+
+## 1.19-dev
+- RP2040 HAL; Pico full programming cycle verified.
+
+## 1.18
+- Extract CH32V203 Flash driver; C3 hardware validation.
+
+## 1.17
+- Extract portable RVSWD core; C3 validation.
+
+## 1.16
+- Extract ESP32 HAL; C3 validation.
+
+## 1.11–1.15 experimental series
+- Selective erase, repeated Blink programming, second-block pattern and adjacent-block preservation.
+- Mass erase and verification of 64 KiB (16384 words).
+- Erased readback observed as 0xE339E339.
+
+Exact source snapshots for these experimental versions are pending upload; this is a record of hardware development, not a claim of published GitHub releases.
+
 ## 1.10.1 — initial source release
 - Based on hardware-tested experimental 0.10 and editorial 0.10.1.
 - Unified release labels, licensing notices and bilingual documentation.
