@@ -22,7 +22,7 @@
 - Mass erase and verification of 64 KiB (16384 words).
 - Erased readback observed as 0xE339E339.
 
-Exact source snapshots for these experimental versions are pending upload; this is a record of hardware development, not a claim of published GitHub releases.
+V1.20-dev source files and ZIP are published in the [pre-release](https://github.com/Piraniya24/Universal-RVSWD-Programmer/releases/tag/v1.20-dev). Intermediate version entries record hardware development, not separate published releases.
 
 ## 1.10.1 — initial source release
 - Based on hardware-tested experimental 0.10 and editorial 0.10.1.
