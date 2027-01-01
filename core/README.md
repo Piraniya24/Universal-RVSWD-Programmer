@@ -1,3 +1,3 @@
 # Portable RVSWD core
 
-Planned extraction; not implemented in v1.10.1. Current implementation is in firmware/esp32-c3.
+The experimental v1.17 separated protocol logic from the hardware layer; v1.18 separated the CH32V203 Flash driver. v1.19 added RP2040; v1.20 added STM32 and ESP32-S3 selection. Three HAL implementations serve four hosts. The Flash driver still uses Serial diagnostics. Exact tested source snapshots are pending repository upload. See ../hardware/VALIDATION-2027-01-01.md.
