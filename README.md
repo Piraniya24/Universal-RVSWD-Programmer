@@ -16,7 +16,7 @@ Free for makers. Fair for creators.
 
 Target: CH32V203F8P6. Debug, CPU, RAM, Flash read, mass erase (64 KiB), embedded 84-byte Blink programming and cold boot confirmed on all four hosts at the versions above.
 
-The latest milestone is not yet a stable release. The previously published source remains in firmware/esp32-c3 until the exact tested multi-platform archive is committed. See [test report](hardware/VALIDATION-2027-01-01.md), [wiring and setup](hardware/MULTIPLATFORM.md), [roadmap](ROADMAP.md), [changelog](CHANGELOG.md).
+The milestone is published as a [pre-release v1.20-dev](https://github.com/Piraniya24/Universal-RVSWD-Programmer/releases/tag/v1.20-dev). [Download the Arduino sketch ZIP](https://github.com/Piraniya24/Universal-RVSWD-Programmer/releases/download/v1.20-dev/Universal_RVSWD_Programmer_v1.20-dev.zip), or browse [source files](firmware). For Arduino IDE use the extracted sketch folder matching the .ino filename. Previous source remains in firmware/esp32-c3. See [test report](hardware/VALIDATION-2027-01-01.md), [wiring and setup](hardware/MULTIPLATFORM.md), [roadmap](ROADMAP.md), [changelog](CHANGELOG.md).
 
 Use only a spare target: erase and programming commands destroy data. Arbitrary BIN/HEX upload is not implemented.
 
